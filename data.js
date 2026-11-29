@@ -1414,7 +1414,7 @@ const MEMBERS = [
         "links": []
     },
     {
-        "name": "Hana",
+        "name": "Hana N.",
         "joined": "Winter 2026",
         "instruments": [
             3
@@ -1493,7 +1493,7 @@ const MEMBERS = [
         "links": []
     },
     {
-        "name": "Tommy",
+        "name": "Tommy Z.",
         "joined": "Fall 2026",
         "instruments": [
             3,
@@ -1514,7 +1514,7 @@ const MEMBERS = [
         "links": []
     },
     {
-        "name": "Hana",
+        "name": "Hana Shi",
         "joined": "Fall 2026",
         "instruments": [
             28,
@@ -1775,7 +1775,7 @@ const MEMBERS = [
         "links": []
     },
     {
-        "name": "Eric",
+        "name": "Eric X.",
         "joined": "Fall 2026",
         "instruments": [
             13,
@@ -1794,6 +1794,98 @@ const MEMBERS = [
             3,
             22,
             24
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Brook",
+        "joined": "Fall 2026",
+        "instruments": [
+            22
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Eden Y.",
+        "joined": "Fall 2026",
+        "instruments": [
+            4,
+            6,
+            12
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Luxen Y.",
+        "joined": "Fall 2026",
+        "instruments": [
+            7,
+            13
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Christy C.",
+        "joined": "Fall 2026",
+        "instruments": [
+            14,
+            12,
+            4
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Hayden L.",
+        "joined": "Fall 2026",
+        "instruments": [
+            13
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Rito K.",
+        "joined": "Fall 2026",
+        "instruments": [
+            13
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Zach W.",
+        "joined": "Fall 2026",
+        "instruments": [
+            3,
+            25,
+            4,
+            7
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Catherine L.",
+        "joined": "Fall 2026",
+        "instruments": [
+            12,
+            3,
+            4
+        ],
+        "roles": [],
+        "links": []
+    },
+    {
+        "name": "Loki L.",
+        "joined": "Fall 2026",
+        "instruments": [
+            4,
+            3
         ],
         "roles": [],
         "links": []
@@ -7215,6 +7307,877 @@ const MUSIC = [
         "references": [
             ""
         ]
+    },
+    {
+        "name": "Blue Bird",
+        "composer": "Ikimonogakari",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        45,
+                        42
+                    ],
+                    "4": [
+                        104
+                    ],
+                    "6": [
+                        116
+                    ],
+                    "7": [
+                        100
+                    ],
+                    "12": [
+                        90
+                    ],
+                    "13": [
+                        77
+                    ],
+                    "14": [
+                        13,
+                        2
+                    ],
+                    "19": [
+                        109
+                    ],
+                    "22": [
+                        51,
+                        115
+                    ],
+                    "24": [
+                        83
+                    ],
+                    "25": [
+                        11
+                    ],
+                    "32": [
+                        35
+                    ],
+                    "33": [
+                        10,
+                        99
+                    ]
+                },
+                "songType": "Large",
+                "id": 0,
+                "arrangers": [
+                    27
+                ]
+            }
+        ],
+        "from": "Naruto",
+        "mediaOrigin": "Anime",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Christmas Song",
+        "composer": "Back number",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        90
+                    ],
+                    "4": [
+                        108
+                    ],
+                    "6": [
+                        64
+                    ],
+                    "7": [
+                        89
+                    ],
+                    "12": [
+                        92
+                    ],
+                    "13": [
+                        77
+                    ],
+                    "14": [
+                        13
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": [],
+                "group": "Belly Number"
+            }
+        ],
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Jane Doe",
+        "composer": "Kenshi Yonezu",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        114,
+                        42
+                    ],
+                    "4": [
+                        116
+                    ],
+                    "6": [
+                        64
+                    ],
+                    "12": [
+                        8
+                    ],
+                    "13": [
+                        117
+                    ],
+                    "14": [
+                        48
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "references": [
+            ""
+        ],
+        "from": "Chainsaw Man"
+    },
+    {
+        "name": "Clac",
+        "composer": "JimmyThumb-P ft. Hatsune Miku",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        41
+                    ],
+                    "4": [
+                        28
+                    ],
+                    "6": [
+                        47
+                    ],
+                    "12": [
+                        54
+                    ],
+                    "13": [
+                        39
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": [],
+                "group": "39!"
+            }
+        ],
+        "mediaOrigin": "Vocaloid",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Harumodoki",
+        "composer": "Nagi Yanagi",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        92
+                    ],
+                    "4": [
+                        105
+                    ],
+                    "6": [
+                        64
+                    ],
+                    "12": [
+                        90,
+                        107
+                    ],
+                    "13": [
+                        39
+                    ],
+                    "14": [
+                        118
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "from": "My Teen Romantic Comedy SNAFU TOO!",
+        "mediaOrigin": "Anime",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Mayoiuta",
+        "composer": "MyGO!!!!!",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        42
+                    ],
+                    "6": [
+                        68
+                    ],
+                    "12": [
+                        101,
+                        87
+                    ],
+                    "13": [
+                        119
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "from": "BanGDream",
+        "mediaOrigin": "Video Game",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Teardrops",
+        "composer": "Poppin'Party",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        94,
+                        95
+                    ],
+                    "4": [
+                        11
+                    ],
+                    "6": [
+                        68
+                    ],
+                    "12": [
+                        100,
+                        87
+                    ],
+                    "13": [
+                        113
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "from": "BanGDream",
+        "mediaOrigin": "Video Game",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "VOID",
+        "composer": "Togenashi Togeari",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        39
+                    ],
+                    "4": [
+                        53
+                    ],
+                    "6": [
+                        48
+                    ],
+                    "12": [
+                        39,
+                        87
+                    ],
+                    "13": [
+                        23
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "from": "Girls Band Cry",
+        "mediaOrigin": "Anime",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Bad Apple!!",
+        "composer": "Masayoshi Minoshima",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        41,
+                        95,
+                        55
+                    ],
+                    "4": [
+                        104
+                    ],
+                    "6": [
+                        68
+                    ],
+                    "12": [
+                        92,
+                        85
+                    ],
+                    "13": [
+                        77
+                    ],
+                    "14": [
+                        47,
+                        106,
+                        13
+                    ],
+                    "19": [
+                        109
+                    ],
+                    "22": [
+                        98,
+                        115
+                    ],
+                    "24": [
+                        27
+                    ],
+                    "25": [
+                        11
+                    ],
+                    "32": [
+                        35
+                    ]
+                },
+                "songType": "Large",
+                "id": 0,
+                "arrangers": [
+                    2
+                ]
+            }
+        ],
+        "from": "Touhou Project",
+        "mediaOrigin": "Vocaloid",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Dance with Steel Ball Run",
+        "composer": "Yugo Kanno",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        11,
+                        37,
+                        48,
+                        64
+                    ],
+                    "4": [
+                        88
+                    ],
+                    "6": [
+                        68
+                    ],
+                    "8": [
+                        103,
+                        3
+                    ],
+                    "12": [
+                        100
+                    ],
+                    "13": [
+                        120
+                    ],
+                    "14": [
+                        106,
+                        2
+                    ],
+                    "19": [
+                        109
+                    ],
+                    "22": [
+                        98
+                    ],
+                    "24": [
+                        83
+                    ],
+                    "25": [
+                        121
+                    ],
+                    "32": [
+                        35
+                    ],
+                    "33": [
+                        99
+                    ]
+                },
+                "songType": "Large",
+                "id": 0,
+                "arrangers": [
+                    9
+                ]
+            }
+        ],
+        "from": "JoJo's Bizarre Adventure",
+        "mediaOrigin": "Anime",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Dress",
+        "composer": "Buck-Tick",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        90
+                    ],
+                    "4": [
+                        105
+                    ],
+                    "6": [
+                        88
+                    ],
+                    "12": [
+                        100
+                    ],
+                    "13": [
+                        119
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Heavydirtysoul",
+        "composer": "Twenty One Pilots",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        54,
+                        27
+                    ],
+                    "4": [
+                        88
+                    ],
+                    "6": [
+                        64
+                    ],
+                    "13": [
+                        8
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Amara",
+        "composer": "sasakure.‌UK feat.HatsuneMiku+KAITO",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        41,
+                        74
+                    ],
+                    "4": [
+                        2
+                    ],
+                    "6": [
+                        64
+                    ],
+                    "12": [
+                        54,
+                        113
+                    ],
+                    "13": [
+                        77
+                    ],
+                    "14": [
+                        13
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "mediaOrigin": "Vocaloid",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Fuwa Fuwa Time",
+        "composer": "HO-KAGO TEA TIME",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        39
+                    ],
+                    "4": [
+                        105
+                    ],
+                    "6": [
+                        47
+                    ],
+                    "12": [
+                        44
+                    ],
+                    "13": [
+                        21
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": [],
+                "group": "Group 1"
+            }
+        ],
+        "from": "K-ON",
+        "mediaOrigin": "Anime",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Renai Circulation",
+        "composer": "Kana Hanazawa",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        42,
+                        73
+                    ],
+                    "6": [
+                        88
+                    ],
+                    "12": [
+                        54
+                    ],
+                    "13": [
+                        21
+                    ],
+                    "24": [
+                        83
+                    ],
+                    "25": [
+                        121
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "from": "Bakemonogatari",
+        "mediaOrigin": "Anime",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Plover",
+        "composer": "yorushika",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        46
+                    ],
+                    "4": [
+                        48
+                    ],
+                    "6": [
+                        68
+                    ],
+                    "12": [
+                        100,
+                        122
+                    ],
+                    "13": [
+                        21
+                    ],
+                    "22": [
+                        114
+                    ],
+                    "25": [
+                        11
+                    ],
+                    "32": [
+                        35
+                    ],
+                    "33": [
+                        10
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Catellena",
+        "composer": "Orange Caramel",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        41,
+                        40,
+                        39
+                    ],
+                    "6": [
+                        68
+                    ],
+                    "12": [
+                        54
+                    ],
+                    "13": [
+                        119
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Hero",
+        "composer": "Mili",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        95
+                    ],
+                    "4": [
+                        105,
+                        123
+                    ],
+                    "6": [
+                        88
+                    ],
+                    "14": [
+                        118
+                    ],
+                    "16": [
+                        82
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": [],
+                "group": "The Reverberation Ensemble"
+            }
+        ],
+        "from": "Limbus Company",
+        "mediaOrigin": "Video Game",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Don't Speak Her Name!",
+        "composer": "Rei Kondoh",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "4": [
+                        28
+                    ],
+                    "14": [
+                        2,
+                        13
+                    ],
+                    "16": [
+                        82
+                    ],
+                    "19": [
+                        9
+                    ],
+                    "22": [
+                        98,
+                        115
+                    ],
+                    "30": [
+                        80
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": []
+            }
+        ],
+        "from": "Fire Emblem: Awakening",
+        "mediaOrigin": "Video Game",
+        "references": [
+            ""
+        ]
+    },
+    {
+        "name": "Megalovania",
+        "composer": "Toby Fox",
+        "performances": [
+            {
+                "concerts": [
+                    16
+                ],
+                "performers": {
+                    "3": [
+                        41,
+                        11,
+                        48,
+                        38,
+                        27
+                    ],
+                    "4": [
+                        116
+                    ],
+                    "6": [
+                        64
+                    ],
+                    "12": [
+                        54
+                    ],
+                    "13": [
+                        21
+                    ],
+                    "14": [
+                        2,
+                        13,
+                        47
+                    ],
+                    "16": [
+                        82
+                    ],
+                    "19": [
+                        109
+                    ],
+                    "22": [
+                        51,
+                        115
+                    ],
+                    "24": [
+                        83
+                    ],
+                    "25": [
+                        121
+                    ],
+                    "32": [
+                        99
+                    ],
+                    "33": [
+                        99
+                    ]
+                },
+                "songType": "Small",
+                "id": 0,
+                "arrangers": [
+                    46
+                ]
+            }
+        ],
+        "from": "Undertale",
+        "mediaOrigin": "Video Game",
+        "references": [
+            ""
+        ]
     }
 ].map((x, i) => ({...x, id: i}));
 
@@ -7894,63 +8857,155 @@ const EVENTS = [
         "end": "2026-10-23|19:00",
         "setlist": [
             {
-                "id": 125
+                "id": 125,
+                "url": "youtu.be/eA2eTq8BDVg"
             },
             {
-                "id": 126
+                "id": 126,
+                "url": "youtu.be/6gLgHEqVLOE"
             },
             {
-                "id": 127
+                "id": 127,
+                "url": "youtu.be/xDiD7rG51VM"
             },
             {
-                "id": 124
+                "id": 124,
+                "url": "youtu.be/ZMmsDjNA86g"
             },
             {
-                "id": 128
+                "id": 128,
+                "url": "youtu.be/sRRniWsmzeQ"
             },
             {
-                "id": 129
+                "id": 129,
+                "url": "youtu.be/sRRniWsmzeQ"
             },
             {
-                "id": 130
+                "id": 130,
+                "url": "youtu.be/sRRniWsmzeQ"
             },
             {
-                "id": 131
+                "id": 131,
+                "url": "youtu.be/sRRniWsmzeQ"
             },
             {
                 "id": -1
             },
             {
-                "id": 132
+                "id": 132,
+                "url": "youtu.be/48Frj_5Vh-8"
             },
             {
-                "id": 133
+                "id": 133,
+                "url": "youtu.be/j0IS_MYIkfg"
             },
             {
-                "id": 134
+                "id": 134,
+                "url": "youtu.be/kGUPEnK1NIU"
             },
             {
-                "id": 135
+                "id": 135,
+                "url": "youtu.be/bboZezJeByg"
             },
             {
-                "id": 136
+                "id": 136,
+                "url": "youtu.be/hwTmL77rzBg"
             },
             {
-                "id": 137
+                "id": 137,
+                "url": "youtu.be/u2cujosBbPE"
             },
             {
-                "id": 140
+                "id": 140,
+                "url": "youtu.be/nLh0QEEeGNA"
             },
             {
-                "id": 139
+                "id": 139,
+                "url": "youtu.be/nLh0QEEeGNA"
             },
             {
-                "id": 138
+                "id": 138,
+                "url": "youtu.be/nLh0QEEeGNA"
             }
         ],
         "location": "UTSU Commons 500 (Lounge)",
         "address": "230 College St, Toronto",
         "poster": "assets/images/posters/concert 2026-10.webp",
+        "setlistTheme": "Light Cold"
+    },
+    {
+        "type": "Concert",
+        "name": "Purple Haze Feedback 2026 Concert",
+        "start": "2026-12-05|18:00",
+        "end": "2026-12-05|21:00",
+        "setlist": [
+            {
+                "id": 141
+            },
+            {
+                "id": 142
+            },
+            {
+                "id": 143
+            },
+            {
+                "id": 144
+            },
+            {
+                "id": 145
+            },
+            {
+                "id": 146
+            },
+            {
+                "id": 147
+            },
+            {
+                "id": 148
+            },
+            {
+                "id": 149
+            },
+            {
+                "id": -1
+            },
+            {
+                "id": 150
+            },
+            {
+                "id": 151
+            },
+            {
+                "id": 152
+            },
+            {
+                "id": 153
+            },
+            {
+                "id": 154
+            },
+            {
+                "id": 155
+            },
+            {
+                "id": 156
+            },
+            {
+                "id": 157
+            },
+            {
+                "id": 158
+            },
+            {
+                "id": 159
+            },
+            {
+                "id": 160
+            }
+        ],
+        "location": "OISE G-162",
+        "address": "252 Bloor Street West, Toronto",
+        "poster": "assets/images/posters/concert 2026-12.webp",
         "setlistTheme": "Light Cold"
     }
 ].map((x, i) => ({...x, id: i}));
