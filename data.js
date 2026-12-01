@@ -7704,7 +7704,7 @@ const MUSIC = [
         ]
     },
     {
-        "name": "Dance with Steel Ball Run",
+        "name": "Dance with STEEL BALL RUN",
         "composer": "Yugo Kanno",
         "performances": [
             {
@@ -8078,7 +8078,7 @@ const MUSIC = [
         ]
     },
     {
-        "name": "Don't Speak Her Name!",
+        "name": "\"Don't Speak Her Name!\"",
         "composer": "Rei Kondoh",
         "performances": [
             {
