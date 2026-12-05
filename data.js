@@ -380,7 +380,7 @@ const INSTRUMENTS = [
     "Ukulele",
     "Electric Guitar",
     "Bass Guitar",
-    "Castnets",
+    "Castanets",
     "Violin",
     "Viola",
     "Cello",
@@ -7560,7 +7560,7 @@ const MUSIC = [
                 "arrangers": []
             }
         ],
-        "from": "BanGDream",
+        "from": "BanG Dream!",
         "mediaOrigin": "Video Game",
         "references": [
             ""
@@ -7598,7 +7598,7 @@ const MUSIC = [
                 "arrangers": []
             }
         ],
-        "from": "BanGDream",
+        "from": "BanG Dream!",
         "mediaOrigin": "Video Game",
         "references": [
             ""
